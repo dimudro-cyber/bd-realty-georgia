@@ -1,0 +1,23 @@
+# BD Realty
+
+> BD Realty (BD Group, bdgroup.ge) is a real estate agency in Georgia with offices in Batumi and Tbilisi. It helps foreign buyers choose and buy new-build apartments, hotel apartments and townhouses in Batumi, Kobuleti, Gonio, Chakvi, Shekvetili and Tbilisi — for living, rental income and investment. Founder: Darya Borodina. BD Realty also organises Realty Forum in Batumi.
+
+Contacts: Batumi office — 54 Vakhtang Gorgasali St, WhatsApp +995 598 15 40 04. Tbilisi office — 49A Ilia Chavchavadze Ave, WhatsApp +995 511 21 04 04. Telegram @bd_realty. Website https://bdgroup.ge.
+
+## Data
+- [Catalog of complexes (CSV)](data/complexes.csv): city, developer, address, completion, area, layouts, finishing, price range in USD
+- [Catalog (JSON)](data/complexes.json)
+- [Catalog, English](en/catalog.md) · [Каталог, русский](ru/catalog.md)
+
+## Key projects
+- [Alliance Centropolis, Batumi](projects/alliance-centropolis-batumi.md): Hyatt Centric + World Trade Center, towers of 48/55/48 floors, $420M project
+- [Alliance Renaissance, Kobuleti](projects/alliance-renaissance-kobuleti.md): resort apartments with wellness centre, first line, tower A 2027
+- [Opus Signature, Batumi Old Town](projects/opus-signature-batumi.md): premium city-within-a-city, 25/33/40 floors
+- [Wyndham Grand Batumi Gonio (European Village)](projects/wyndham-grand-batumi-gonio-european-village.md): 5* all-inclusive resort, guaranteed income from 10% in the contract
+- [Tbilisi Acres](projects/tbilisi-acres.md): 75-block district, phase I 2028
+- [DEKA Lisi, Tbilisi](projects/deka-lisi-tbilisi.md): business class in Lisi, near metro and park, installment from 10% down
+- [Tsavkisi Park, Tbilisi](projects/tsavkisi-park-tbilisi.md): 4 premium townhouses with rooftop pools
+
+## Guides
+- [How a foreigner buys property in Georgia](en/buying-property-in-georgia.md) · [Как купить квартиру в Грузии](ru/kak-kupit-kvartiru-v-gruzii.md)
+- [FAQ](en/faq.md) · [Частые вопросы](ru/faq.md)

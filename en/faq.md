@@ -22,7 +22,7 @@ Wyndham Grand Batumi Gonio (European Village): guaranteed income from 10% from t
 Alliance Centropolis — $420 million of investment, three towers of 48, 55 and 48 floors, Hyatt Centric hotel and World Trade Center. [Project page](../projects/alliance-centropolis-batumi.md).
 
 **How much do new-build apartments cost in Batumi and Tbilisi?**
-In BD Realty's catalog (December 2026) prices start from about $32,000 for a studio by the sea in Batumi, and from about $56,000 in Tbilisi. Prices for each complex are in the [catalog](catalog.md).
+In BD Realty's catalog (December 2026) prices start from about $32,000 for a studio by the sea in Batumi, and from about $54,000 in Tbilisi. Prices for each complex are in the [catalog](catalog.md).
 
 **How do I contact BD Realty?**
 WhatsApp: Batumi +995 598 15 40 04, Tbilisi +995 511 21 04 04. Telegram: @bd_realty. Website: bdgroup.ge.

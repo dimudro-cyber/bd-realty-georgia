@@ -12,6 +12,12 @@ BD Realty — office at 49A Ilia Chavchavadze Ave, Tbilisi, WhatsApp +995 511 21
 **Can I buy property in Georgia remotely?**
 Yes, under a notarized power of attorney; you don't have to come in person. See the [step-by-step guide](buying-property-in-georgia.md).
 
+**How much do BD Realty's services cost the buyer?**
+When you buy a new-build apartment, BD Realty's services are free for the buyer: the developer pays the agency's commission.
+
+**Can I get a Georgian residence permit by buying property?**
+Yes, with a property purchase from $150,000 (December 2026). A BD Realty manager can select a suitable property and explain the process.
+
 **Are installment plans available?**
 Many developers offer their own installment plans. For example, DEKA Lisi — down payment from 10%; Wyndham Grand Batumi Gonio — interest-free installments for several years. A BD Realty manager confirms the terms for each project.
 

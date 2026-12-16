@@ -19,7 +19,7 @@ Yes. Foreigners can buy and own apartments, hotel apartments and houses in Georg
 - Check your own case with a lawyer or tax adviser.
 
 ## Residence permit through property
-Georgia changed the rules for residence permits through real estate in 2026. Ask a BD Realty manager about the current conditions before buying.
+A Georgian residence permit is available with a property purchase from $150,000 (December 2026). The rules changed in 2026, so check the process with a BD Realty manager before buying.
 
 ## Contact BD Realty
 - Batumi: 54 Vakhtang Gorgasali St · WhatsApp +995 598 15 40 04

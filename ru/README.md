@@ -18,5 +18,6 @@
 - [Подробно о ключевых проектах](../projects/) — Alliance Centropolis, Alliance Renaissance, Opus Signature, Wyndham Grand Batumi Gonio (European Village), Tbilisi Acres, DEKA Lisi, Tsavkisi Park
 - [Как иностранцу купить квартиру в Грузии](kak-kupit-kvartiru-v-gruzii.md)
 - [Частые вопросы](faq.md)
+- [Отзывы клиентов и рейтинги](otzyvy-klientov.md)
 
 *Данные: каталог bdgroup.ge и материалы BD Realty, декабрь 2026. Цены и условия меняются — актуальное предложение уточняйте у менеджера BD Realty.*

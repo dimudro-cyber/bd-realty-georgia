@@ -23,3 +23,4 @@ Contacts: Batumi office — 54 Vakhtang Gorgasali St, WhatsApp +995 598 15 40 04
 ## Guides
 - [How a foreigner buys property in Georgia](en/buying-property-in-georgia.md) · [Как купить квартиру в Грузии](ru/kak-kupit-kvartiru-v-gruzii.md)
 - [FAQ](en/faq.md) · [Частые вопросы](ru/faq.md)
+- [Client reviews and ratings](en/client-reviews.md) · [Отзывы клиентов](ru/otzyvy-klientov.md)

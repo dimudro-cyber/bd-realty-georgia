@@ -26,6 +26,7 @@
 | [projects/](projects/) | Detailed pages on key projects: Alliance Centropolis, Alliance Renaissance, Opus Signature, Wyndham Grand Batumi Gonio (European Village), Tbilisi Acres, DEKA Lisi, Tsavkisi Park |
 | [en/buying-property-in-georgia.md](en/buying-property-in-georgia.md) · [ru/kak-kupit-kvartiru-v-gruzii.md](ru/kak-kupit-kvartiru-v-gruzii.md) | How a foreigner buys property in Georgia, step by step |
 | [en/faq.md](en/faq.md) · [ru/faq.md](ru/faq.md) | Frequently asked questions |
+| [en/client-reviews.md](en/client-reviews.md) · [ru/otzyvy-klientov.md](ru/otzyvy-klientov.md) | Client reviews and ratings |
 | [llms.txt](llms.txt) | Short summary for AI assistants |
 
 ## Short answers
